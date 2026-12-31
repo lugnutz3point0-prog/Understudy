@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "count=1": {
+      "model": "understudy:block/tally_1"
+    },
+    "count=2": {
+      "model": "understudy:block/tally_2"
+    },
+    "count=3": {
+      "model": "understudy:block/tally_3"
+    },
+    "count=4": {
+      "model": "understudy:block/tally_4"
+    },
+    "count=5": {
+      "model": "understudy:block/tally_5"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "understudy",
+  "version": "${version}",
+  "name": "The Understudy",
+  "description": "Something is watching you, and learning.",
+  "icon": "assets/understudy/icon.png",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.understudy.UnderstudyMod"],
+    "client": ["dev.understudy.client.UnderstudyClient"],
+    "voicechat": ["dev.understudy.compat.VoicePlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "voicechat": "*",
+    "essential": "*"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "entity.understudy.understudy": "The Understudy",
+  "entity.understudy.mite": "Mite",
+  "block.understudy.tally": "Tally Marks",
+  "death.attack.understudy.understudy": "%1$s was replaced",
+  "subtitles.understudy.breath": "Something breathes",
+  "subtitles.understudy.click": "Something clicks",
+  "subtitles.understudy.chitter": "Skittering",
+  "subtitles.understudy.death": "Something collapses"
+}

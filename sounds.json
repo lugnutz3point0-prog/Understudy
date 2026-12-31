@@ -1,0 +1,32 @@
+{
+  "breath": {
+    "subtitle": "subtitles.understudy.breath",
+    "sounds": [
+      "understudy:breath1",
+      "understudy:breath2",
+      "understudy:breath3"
+    ]
+  },
+  "click": {
+    "subtitle": "subtitles.understudy.click",
+    "sounds": [
+      "understudy:click1",
+      "understudy:click2",
+      "understudy:click3"
+    ]
+  },
+  "chitter": {
+    "subtitle": "subtitles.understudy.chitter",
+    "sounds": [
+      "understudy:chitter1",
+      "understudy:chitter2",
+      "understudy:chitter3"
+    ]
+  },
+  "death": {
+    "subtitle": "subtitles.understudy.death",
+    "sounds": [
+      "understudy:death"
+    ]
+  }
+}
